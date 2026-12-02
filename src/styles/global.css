@@ -1,0 +1,24 @@
+:root {
+  --green-700: #2f6b4f;
+  --green-500: #4a9a74;
+  --green-100: #e6f3ec;
+  --bg: #f4f7f5;
+  --surface: #ffffff;
+  --text: #1f2a24;
+  --muted: #6b7a72;
+  --border: #e2e8e4;
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --radius: 12px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.5;
+}
