@@ -1,14 +1,19 @@
 const links = ["Dashboard", "Orders", "Products", "Customers", "Settings"];
 
-function Sidebar() {
+function Sidebar({ active, onSelect }) {
   return (
     <aside className="sidebar">
       <div className="sidebar__brand">🌿 Growth Store</div>
       <nav className="sidebar__nav">
-        {links.map((link, i) => (
-          <a key={link} href="#!" className={i === 0 ? "sidebar__link sidebar__link--active" : "sidebar__link"}>
+        {links.map((link) => (
+          <button
+            key={link}
+            type="button"
+            className={link === active ? "sidebar__link sidebar__link--active" : "sidebar__link"}
+            onClick={() => onSelect(link)}
+          >
             {link}
-          </a>
+          </button>
         ))}
       </nav>
     </aside>
